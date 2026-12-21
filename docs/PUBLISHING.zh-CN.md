@@ -43,4 +43,4 @@ git push origin main
 
 ## 4. 来源和许可证
 
-根目录 MIT 许可证用于原创文档与辅助脚本；原 watcher 保留 GPLv2，第三方 unit 保留 Apache-2.0 来源说明，见 [NOTICE](../NOTICE.zh-CN.md)。原作者的驱动修复及本次环境适配分别在 [源码说明](SOURCE-ANALYSIS.zh-CN.md)中列明。
+根目录的 [MITNC-1.0 许可证](../LICENSE)用于原创文档与辅助脚本；原 watcher 保留 GPLv2，第三方 unit 保留 Apache-2.0 来源说明，见 [NOTICE](../NOTICE.zh-CN.md)。原作者的驱动修复及本次环境适配分别在 [源码说明](SOURCE-ANALYSIS.zh-CN.md)中列明。

@@ -45,4 +45,4 @@ Keep corresponding English and Chinese guides aligned. In particular, preserve p
 
 ## 4. Sources and licenses
 
-The root MIT license covers original documentation and helper scripts. The upstream watcher retains GPLv2, and the third-party unit retains Apache-2.0 attribution; see [NOTICE](../NOTICE.md). The [source analysis](SOURCE-ANALYSIS.md) distinguishes upstream driver fixes from this machine's environment adaptations.
+The root [MITNC-1.0 license](../LICENSE) covers original documentation and helper scripts. The upstream watcher retains GPLv2, and the third-party unit retains Apache-2.0 attribution; see [NOTICE](../NOTICE.md). The [source analysis](SOURCE-ANALYSIS.md) distinguishes upstream driver fixes from this machine's environment adaptations.

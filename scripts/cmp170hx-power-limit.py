@@ -1,6 +1,6 @@
 #!/usr/bin/python3
 """Apply and verify this card's 150 W limit; fail if NVML cannot see it."""
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 import csv
 import os
 import subprocess

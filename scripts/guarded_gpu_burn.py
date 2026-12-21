@@ -3,7 +3,7 @@
 
 Publication copy: only GPU UUID, tool path and result path are externalized.
 """
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 import csv
 import ctypes as C
 from datetime import datetime

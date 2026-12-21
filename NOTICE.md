@@ -6,8 +6,8 @@ This repository records a successful reproduction. It does not implement a new N
 
 | File / content | Source | License |
 | --- | --- | --- |
-| Original documentation, data preparation, plotting, and offline verification tools | This reproduction | Root MIT license |
-| `scripts/check_loaded_module.py`, topology check, 150 W helper, temperature monitor | Local helpers used in the measured run; published power/temperature copies externalize parameters, and the temperature copy also refuses to overwrite an existing result directory | Root MIT license |
+| Original documentation, data preparation, plotting, and offline verification tools | This reproduction | [MITNC-1.0](LICENSE) |
+| `scripts/check_loaded_module.py`, topology check, 150 W helper, temperature monitor | Local helpers used in the measured run; published power/temperature copies externalize parameters, and the temperature copy also refuses to overwrite an existing result directory | [MITNC-1.0](LICENSE) |
 | `third_party/cmp-gen2-watch/cmp-gen2-watch.c` | Johnnydaboy/cmpunlocker at `658110d5d1f15f7174d18f57caad4cab7d04593a`; the original file credits cmpunlocker PR #35 | GPL-2.0-only; see LICENSE in the same directory |
 | `configs/host/cmp-gen2-watch.service` | Based on packaging/systemd/cmp-gen2-watch.service in Johnnydaboy/170hx-pve-gen2-controller at `9ba9da505f64d2c1a56703edc9516f42712ec7d9`, with this machine's topology ExecStartPre added | Apache-2.0; see third_party/licenses/Apache-2.0.txt |
 

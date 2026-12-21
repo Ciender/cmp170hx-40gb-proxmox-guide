@@ -518,4 +518,4 @@ Run `python3 tools/verify_evidence.py` to check the evidence offline. See [PUBLI
 - [NVIDIA/open-gpu-kernel-modules](https://github.com/NVIDIA/open-gpu-kernel-modules/tree/610.43.02): base driver source.
 - [wilicc/gpu-burn](https://github.com/wilicc/gpu-burn/tree/0d19c94dcb2e9b6858b7586a4c327674cd67113b): stress-test tool.
 
-Original documentation and helper scripts use the MIT license. Third-party files retain their own licenses and attribution; see [NOTICE.md](NOTICE.md).
+Original documentation and helper scripts use [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). Third-party files retain their own licenses and attribution; see [NOTICE.md](NOTICE.md).

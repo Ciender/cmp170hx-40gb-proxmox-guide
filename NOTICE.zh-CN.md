@@ -6,8 +6,8 @@
 
 | 文件 / 内容 | 来源 | 许可证 |
 | --- | --- | --- |
-| 原创文档、数据整理、绘图及离线核验工具 | 本次复现记录 | 根目录 MIT |
-| `scripts/check_loaded_module.py`、拓扑检查、150W helper、温控 helper | 本次实测使用的本地辅助脚本；功率与温控副本外置参数，温控副本另拒绝覆盖现有输出目录 | 根目录 MIT |
+| 原创文档、数据整理、绘图及离线核验工具 | 本次复现记录 | [MITNC-1.0](LICENSE) |
+| `scripts/check_loaded_module.py`、拓扑检查、150W helper、温控 helper | 本次实测使用的本地辅助脚本；功率与温控副本外置参数，温控副本另拒绝覆盖现有输出目录 | [MITNC-1.0](LICENSE) |
 | `third_party/cmp-gen2-watch/cmp-gen2-watch.c` | Johnnydaboy/cmpunlocker，提交 `658110d5d1f15f7174d18f57caad4cab7d04593a`，原文件注明基于 cmpunlocker PR #35 | GPL-2.0-only，见同目录 LICENSE |
 | `configs/host/cmp-gen2-watch.service` | 基于 Johnnydaboy/170hx-pve-gen2-controller，提交 `9ba9da505f64d2c1a56703edc9516f42712ec7d9` 的 packaging/systemd/cmp-gen2-watch.service，增加本机拓扑 ExecStartPre | Apache-2.0，见 third_party/licenses/Apache-2.0.txt |
 

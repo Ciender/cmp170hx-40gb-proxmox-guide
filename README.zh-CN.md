@@ -517,4 +517,4 @@ tools/verify_evidence.py            离线核验文档所引用的关键实测�
 - [NVIDIA/open-gpu-kernel-modules](https://github.com/NVIDIA/open-gpu-kernel-modules/tree/610.43.02)：基础驱动源码。
 - [wilicc/gpu-burn](https://github.com/wilicc/gpu-burn/tree/0d19c94dcb2e9b6858b7586a4c327674cd67113b)：压力测试工具。
 
-本仓库原创文档和辅助脚本使用 MIT 许可证；第三方文件保留其自身许可证和来源，见 [NOTICE.md](NOTICE.zh-CN.md)。
+本仓库原创文档和辅助脚本采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。第三方文件保留其自身许可证和来源，见 [NOTICE.md](NOTICE.zh-CN.md)。
